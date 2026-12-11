@@ -241,7 +241,6 @@ class DiffuEraser_SM_Extension(ComfyExtension):
     async def get_node_list(self) -> list[type[io.ComfyNode]]:
         return [
             Propainter_Loader,
-            DiffuEraser_Loader,
             DiffuEraser_PreData,
             Propainter_Sampler,
             DiffuEraser_Sampler,
